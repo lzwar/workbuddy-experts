@@ -9,6 +9,7 @@
       "name": "multimedia-exhibition-curator",
       "source": "./plugins/multimedia-exhibition-curator",
       "description": "AI-powered multimedia exhibition curation expert: LLM and agent-driven exhibits, from narrative and visitor flow to exhibit matrix, technology, budget bands and acceptance checklist.",
+      "description_en": "AI-powered multimedia exhibition curation expert: LLM and agent-driven exhibits, from narrative and visitor flow to exhibit matrix, technology, budget bands and acceptance checklist.",
       "version": "1.0.0",
       "author": {
         "name": "lzwAR",
@@ -22,7 +23,7 @@
         "AI exhibit",
         "digital exhibition hall"
       ],
-      "category": "内容创作"
+      "category": "content-creation"
     }
   ]
 }
