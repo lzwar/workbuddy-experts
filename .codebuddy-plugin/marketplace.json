@@ -1,0 +1,28 @@
+{
+  "name": "lzwar-experts",
+  "owner": {
+    "name": "lzwAR",
+    "email": "318510924@qq.com"
+  },
+  "plugins": [
+    {
+      "name": "multimedia-exhibition-curator",
+      "source": "./plugins/multimedia-exhibition-curator",
+      "description": "AI-powered multimedia exhibition curation expert: LLM and agent-driven exhibits, from narrative and visitor flow to exhibit matrix, technology, budget bands and acceptance checklist.",
+      "version": "1.0.0",
+      "author": {
+        "name": "lzwAR",
+        "email": "318510924@qq.com"
+      },
+      "homepage": "https://github.com/lzwar/workbuddy-experts",
+      "keywords": [
+        "multimedia exhibition",
+        "exhibition curation",
+        "interactive exhibits",
+        "AI exhibit",
+        "digital exhibition hall"
+      ],
+      "category": "内容创作"
+    }
+  ]
+}

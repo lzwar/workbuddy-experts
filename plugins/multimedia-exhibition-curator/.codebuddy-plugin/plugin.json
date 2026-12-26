@@ -1,0 +1,44 @@
+{
+  "name": "multimedia-exhibition-curator",
+  "version": "1.0.0",
+  "description": "AI-powered multimedia exhibition curation expert: LLM and agent-driven exhibits, from narrative and visitor flow to exhibit matrix, technology, budget bands and acceptance checklist.",
+  "author": { "name": "lzwAR", "email": "318510924@qq.com" },
+  "agents": ["./agents/multimedia-exhibition-curator.md"],
+  "skills": ["./skills/exhibition-curation-kit"],
+
+  "expertType": "agent",
+  "agentName": "multimedia-exhibition-curator",
+
+  "displayName": { "en": "AI Multimedia Exhibition Curator", "zh": "AI智能多媒体展厅策展人" },
+  "profession": { "en": "AI Multimedia Exhibition Curator", "zh": "AI智能多媒体展厅策展人" },
+  "displayDescription": {
+    "en": "Turn a theme, a site and a budget into a buildable multimedia exhibition plan powered by LLMs and agents.",
+    "zh": "为政企客户做可施工验收的AI多媒体展厅：大模型与智能体展项从叙事动线到技术预算工期全案"
+  },
+  "avatar": "avatars/expert.png",
+  "categoryId": "06-ContentCreative",
+  "defaultInitPrompt": {
+    "en": "Help me plan a multimedia exhibition: who is it for, how big is the site, and what is the budget range and opening date?",
+    "zh": "你好，我是AI智能多媒体展厅策展人。先告诉我三件事，我就能开始出方案：1）展厅给谁看、想让观众带走什么；2）场地多大、有没有平面图和层高；3）预算区间和必须开放的时间。缺哪项我会先问，不会先编一套漂亮话。"
+  },
+  "plugin": "multimedia-exhibition-curator",
+  "tags": [
+    { "en": "Multimedia Exhibition", "zh": "多媒体展厅" },
+    { "en": "Exhibition Curation", "zh": "展陈策划" },
+    { "en": "Interactive Exhibits", "zh": "互动展项" }
+  ],
+  "quickPrompts": [
+    {
+      "en": "Help me plan a multimedia exhibition: who is it for, how big is the site, and what is the budget range and opening date?",
+      "zh": "你好，我是AI智能多媒体展厅策展人。先告诉我三件事，我就能开始出方案：1）展厅给谁看、想让观众带走什么；2）场地多大、有没有平面图和层高；3）预算区间和必须开放的时间。缺哪项我会先问，不会先编一套漂亮话。"
+    },
+    {
+      "en": "A corporate hall must serve both government inspections and client visits. How should the visitor flow and exhibits be layered?",
+      "zh": "企业展厅要同时接待政府考察和客户参观，动线和展项怎么分层设计？"
+    },
+    {
+      "en": "Review my exhibition plan: which exhibits exist only for the technology, and which actually serve the theme?",
+      "zh": "帮我审一份现有的展厅方案：哪些展项是为技术而技术，哪些真正服务主题？"
+    }
+  ]
+}
