@@ -1,6 +1,20 @@
 ---
 name: exhibition-curation-kit
-description: 多媒体展厅策展全案工具包：输入清单、展项矩阵、技术造价区间、验收清单、案例模板与展项技术核查。触发词：展厅方案、展项矩阵、审展厅方案、数字展厅策展、展项选型、验收清单、AI 展项、大模型互动、数字人问答、AIGC 展项。
+display_name: 展厅策展工具包
+display_name_en: Exhibition Curation Kit
+description: "多媒体展厅策展全案工具包：输入清单、展项矩阵、技术造价区间、验收清单、案例模板与展项技术核查。触发词：展厅方案、展项矩阵、审展厅方案、数字展厅策展、展项选型、验收清单、AI 展项、大模型互动、数字人问答、AIGC 展项。"
+description_zh: "多媒体展厅策展全案工具包：输入清单、展项矩阵、技术造价区间、验收清单、案例模板与展项技术核查。"
+description_en: "Full-plan toolkit for multimedia exhibition curation: input checklist, exhibit matrix, technology cost bands, acceptance checklist, case templates and exhibit technology verification."
+version: 1.0.0
+author: "lzwAR"
+examples_zh:
+- "帮我做一份政企展厅的展项矩阵和预算区间"
+- "沙盘、全息展柜这类展项怎么跟供应商核查"
+- "审一下这份展厅方案，砍掉为技术而技术的展项"
+examples_en:
+- "Build an exhibit matrix and budget bands for a government and enterprise exhibition hall"
+- "How do I verify a holographic showcase and sand table exhibit with suppliers"
+- "Review this exhibition plan and cut the exhibits that only serve the technology"
 ---
 
 # 展厅策展工具包（exhibition-curation-kit）

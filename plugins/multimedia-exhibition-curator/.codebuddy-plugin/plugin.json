@@ -3,6 +3,18 @@
   "version": "1.0.0",
   "description": "AI-powered multimedia exhibition curation expert: LLM and agent-driven exhibits, from narrative and visitor flow to exhibit matrix, technology, budget bands and acceptance checklist.",
   "author": { "name": "lzwAR", "email": "318510924@qq.com" },
+  "homepage": "https://github.com/lzwar/workbuddy-experts",
+  "license": "MIT",
+  "keywords": [
+    "multimedia exhibition",
+    "exhibition curation",
+    "exhibit planning",
+    "digital exhibition hall",
+    "AI exhibit",
+    "museum exhibition",
+    "immersive exhibit",
+    "budget estimation"
+  ],
   "agents": ["./agents/multimedia-exhibition-curator.md"],
   "skills": ["./skills/exhibition-curation-kit"],
 
